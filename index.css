@@ -1,0 +1,118 @@
+.header-body {
+    background-color: #000000;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 30px;
+    gap:30 ;
+}
+
+.div-icon0 i {
+    color: yellow;
+    font-size: 40px;
+
+}
+
+.div-title h1 {
+    font-size: 25px;
+    text-transform: uppercase;
+    /*d4ixa o texto em caixa alta*/
+    color: yellow;
+
+}
+
+
+.div-list ul, li {
+
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    color: yellow; /*remove "bolinhas da lista*/
+}
+
+.div-list ul li a {
+    text-decoration: none; /*remove o sublinhado*/
+    color: yellow; /*cor da lrtra*/
+}
+
+.section-01 {
+    background-color: #000000; /*cor de fundo*/
+    display: flex; /*tornando o item flex/lado a lado*/
+    justify-content: space-evenly; /*alinhamento horizontal*/
+    align-items: center; /*alinhamento vertical*/ 
+    gap: 15px; /*espaço entre as div*/
+    padding: 100px; /*Prennchimento interno*/
+}
+
+.img-section-01{
+    width: 300px; /*largura da imagem*/
+    height: 350px; /* altura da img*/
+    box-shadow: 10px 10px 20px white; /*sombra da caixa*/
+    border-radius: 40px; /*arrendondamento da img*/
+}
+
+.section-01 p {
+    color: white; /*cor da letra*/
+    font-size: 30px; /*tamanho da letra*/
+    font-family: arial; /*familia de font*/
+    margin-left: 30px;  /*espaçamento lateral esquerdo*/
+    font-weight: 700; /*peso da fonte*/
+    text-align: center; /*alinhamento do texto*/
+    justify-content: space-evenly;
+}
+
+span {
+    font-size: 40px;
+    color: yellow;
+    text-transform: uppercase;
+}
+
+
+    .section-02 {
+    background-color: black; /* cor de fundo*/
+    padding: 100px; /*Espaçamento interno*/
+    display: flex; /*os itens ficaram lado a lado*/
+    flex-direction: column; /*modificação a direção*/
+    align-items: center;
+    justify-content: space-evenly; 
+    }
+
+        .div-icons {
+            color:yellow;
+            font-size: 40px;
+            margin-left: 20px
+        }
+
+
+        .div-paragrafo p {
+            color: white; 
+            font-size: 30px
+        }
+
+
+        .section-03 {
+            padding: 150px; /*preenchimento interno*/
+            background-image: url(imagem.SQUAD/architecture-3128917_1280.jpg); /*Imagem de fundo*/
+            background-attachment: fixed; /*posicionamento fixo*/
+            background-position: center top; /*posicionamento da img*/
+            /*alinhamento do potão*/
+            display: flex; /*tornando a section flex,sendo possível fazer alinhamento*/
+            justify-content: center; /*alinhamento horizontal*/
+            align-items: center; /*alinhamento vertical*/
+        }
+
+        .section-03 button {
+            background-color: yellow; /*cor de fundo*/
+            width: 180px; /*largura do botão*/
+            padding: 10px; /*espaçamento interno*/
+            border: none;  /*removendo borda*/
+            box-shadow: 5px 5px 10px white ; /*sombra do botão*/
+        }
+
+        .section-03 button:hover {
+            background-color: rgba(255, 255, 0, 0.486); /*alternancia da cor ao passar o mouse*/
+            transition: 0.8s; /*transição da ação do hover*/
+            box-shadow: 5px 5px 10px rgba(255, 255, 255, 0.445);
+        /*alternancia da cor da sombra ao passar o mouse*/
+
+        }
